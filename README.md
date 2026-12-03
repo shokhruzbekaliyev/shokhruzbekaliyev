@@ -26,6 +26,6 @@ Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API,
 
 Finalist, UZEX AI Hackathon (2026)
 
-Qurloyiha.uz - construction attendance platform with face recognition and GPS geofencing, published on Google Play
+Qurloyiha.uz - construction attendance platform with face recognition and GPS geofencing
 
 Most of my code lives in private repositories (commercial projects). Happy to walk through it in an interview.
