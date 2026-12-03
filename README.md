@@ -15,7 +15,7 @@ Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API,
 
 ## Highlights
 
-Finalist, UZEX "The Exchange of 2035" AI hackathon (2026)
+Finalist, UZEX AI Hackathon (2026)
 
 Qurloyiha.uz - construction attendance platform with face recognition and GPS geofencing, published on Google Play
 
