@@ -11,7 +11,7 @@ Fullstack developer (Java / Spring Boot) and founder of **Altron IT Team MChJ**,
 
 ## Tech stack
 
-Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API, Payme and Click integrations
+Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API, payment system integrations (Payme, Click and others)
 
 ## Highlights
 
