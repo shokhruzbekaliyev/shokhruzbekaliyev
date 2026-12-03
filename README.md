@@ -19,7 +19,7 @@ Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API,
 - model-lab: fine-tuning a 1.5B code model to write aiogram 3 bots (pass rate 2.6% to 75.6% on my own eval set)
 - Ombor + Kassa: inventory and point-of-sale system for a computer shop (Flask, SQLite)
 - Chrome + Desktop AI agent: carries out plain-language tasks in real Chrome and on Windows (Playwright, DeepSeek)
-- Rahmona: Telegram assistant bot with long-term memory (DeepSeek)
+- Rahmona: AI agent in Telegram with long-term memory (DeepSeek)
 - AI Agent Web: Claude chat app with file analysis and web search (FastAPI, MySQL)
 
 ## Highlights
