@@ -4,7 +4,7 @@ Fullstack developer (Java / Spring Boot) and founder of **Altron IT Team MChJ**,
 
 ## Products
 
-- [Osonbot.uz](https://osonbot.uz) - AI platform that creates Telegram bots from plain-language prompts (1,200+ users, 610 bots created)
+- [Osonbot.uz](https://osonbot.uz) - AI platform that creates Telegram bots from plain-language prompts
 - Taklif.io - online invitations delivered by SMS (in development)
 - Diskret.uz - study service for university students
 - More projects: [altron.uz](https://altron.uz)
