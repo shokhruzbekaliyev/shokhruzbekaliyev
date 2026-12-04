@@ -15,12 +15,13 @@ Java, Spring Boot, PostgreSQL, Python, JavaScript, Docker, Nginx, Anthropic API,
 
 ## More projects
 
-- UZEX AI agent: Russian/Uzbek AI agent over a registry of 500,000 exchange deals, live at birja.altron.uz
-- model-lab: fine-tuning a small code model to write Telegram bots
-- Ombor + Kassa: inventory and point-of-sale system for a computer shop (Flask, SQLite)
-- Chrome + Desktop AI agent: carries out plain-language tasks in real Chrome and on Windows
-- Rahmona: AI agent in Telegram with long-term memory
-- AI Agent Web: AI chat app with file analysis and web search (FastAPI, MySQL)
+- [UZEX AI agent](https://github.com/shokhruzbekaliyev/uzex-ai-agent-showcase): Russian/Uzbek AI agent over a registry of 500,000 exchange deals, live at birja.altron.uz
+- [Chrome + Desktop AI agent](https://github.com/shokhruzbekaliyev/sevinch-agent-showcase): carries out plain-language tasks in real Chrome and on Windows
+- [Rahmona](https://github.com/shokhruzbekaliyev/rahmona-bot-showcase): AI agent in Telegram with long-term memory
+- [AI Agent Web](https://github.com/shokhruzbekaliyev/ai-agent-web-showcase): AI chat app with file analysis and web search (FastAPI, MySQL)
+- [Ombor + Kassa](https://github.com/shokhruzbekaliyev/ombor-kassa-showcase): inventory and point-of-sale system for a computer shop (Flask, SQLite)
+- [model-lab](https://github.com/shokhruzbekaliyev/model-lab-showcase): fine-tuning a small code model to write Telegram bots
+- [Alo Sifat](https://github.com/shokhruzbekaliyev/alosifat-showcase), [Qurloyiha.uz](https://github.com/shokhruzbekaliyev/qurloyiha-showcase): CRM platform and construction attendance platform
 
 ## Highlights
 
